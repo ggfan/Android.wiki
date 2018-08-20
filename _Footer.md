@@ -1,1 +1,1 @@
-Show your secrets, Android!
+Open up to embrace the beauty of the world!
