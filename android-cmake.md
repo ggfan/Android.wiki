@@ -6,7 +6,11 @@
 - add_subdirectory(srcDir, binDir)
 ```
     1. In the top leve CMakeLists.txt, binDir is mandatory
-    2. $ANDROID_ABI needs to be embedded inside the binDir (either explicitly or implicitly). This is because that android builds multiple ABIs, different abi's object files would overwrite each other if not separate them -- when that happens, every build is fresh from start, even there is no source code change.
+    2. $ANDROID_ABI needs to be embedded inside the binDir (either explicitly or implicitly).
+       This is because that android builds multiple ABIs, different abi's object files would overwrite each other
+       if not separate them -- when that happens, every build is fresh from start,
+       even when there is no source code change.
+    3. CMAKE_BINARY_DIR for android has ABI embedded, it could be used directly ( so are others )
 ```
 
 # Gradle Invoke Format
