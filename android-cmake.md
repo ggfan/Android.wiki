@@ -2,6 +2,13 @@
 - [Android Plugin DSL](https://google.github.io/android-gradle-dsl/current/index.html)
 - [CMakeOptions](https://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.ExternalNativeCmakeOptions.html)
 
+# Tips
+- add_subdirectory(srcDir, binDir)
+```
+    1. In the top leve CMakeLists.txt, binDir is mandatory
+    2. $ANDROID_ABI needs to be embedded inside the binDir (either explicitly or implicitly). This is because that android builds multiple ABIs, different abi's object files would overwrite each other if not separate them -- when that happens, every build is fresh from start, even there is no source code change.
+```
+
 # Gradle Invoke Format
 ```
 /Users/gfan/Library/Android/sdk/cmake/3.6.4111459/bin/cmake
