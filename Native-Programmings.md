@@ -1,0 +1,2 @@
+# Libs
+[GNU libstdc++](https://gcc.gnu.org/onlinedocs/libstdc++/) is deprecating in NDK and [VNDK](https://source.android.com/devices/architecture/vndk/), replaced with [LLVM libc++](https://libcxx.llvm.org/)
