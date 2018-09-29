@@ -1,3 +1,6 @@
+# CMake Readings
+- [Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
+
 # Gradle externalNativeBuild
 - [Android Plugin DSL](https://google.github.io/android-gradle-dsl/current/index.html)
 - [CMakeOptions](https://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.ExternalNativeCmakeOptions.html)
