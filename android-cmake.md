@@ -4,6 +4,7 @@
 # Gradle externalNativeBuild
 - [Android Plugin DSL](https://google.github.io/android-gradle-dsl/current/index.html)
 - [CMakeOptions inside defaultConfig block](https://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.ExternalNativeCmakeOptions.html)
+- looks and feel [CMakeOptions](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.ExternalNativeBuildOptions.html)
 - [CMake Configuration Block](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.CmakeOptions.html)
 
 # Tips
