@@ -10,7 +10,7 @@ andriod {
 }
 
 ```
-Refer to [DSL page](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.NdkBuildOptions.html) for list of configurable options
+Refer to [DSL page](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.NdkBuildOptions.html) and [option list](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.ExternalNativeNdkBuildOptions.html) for details
 
 - externalNativeBuild Block
 1. path
