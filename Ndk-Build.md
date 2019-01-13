@@ -10,8 +10,7 @@ andriod {
 }
 
 ```
-Refer to [DSL page](Refer to DSL page for configurable devices 
-) for configurable devices 
+Refer to [DSL page](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.NdkBuildOptions.html) for configurable devices 
 # Usage
 
 # ndk-build parameters
