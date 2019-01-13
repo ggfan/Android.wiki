@@ -3,7 +3,8 @@
 
 # Gradle externalNativeBuild
 - [Android Plugin DSL](https://google.github.io/android-gradle-dsl/current/index.html)
-- [CMakeOptions](https://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.ExternalNativeCmakeOptions.html)
+- [CMakeOptions inside defaultConfig block](https://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.ExternalNativeCmakeOptions.html)
+- [CMake Configuration Block](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.CmakeOptions.html)
 
 # Tips
 - add_subdirectory(srcDir, binDir)
