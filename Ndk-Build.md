@@ -1,3 +1,17 @@
+# From Gradle Script
+## inside defaultConfig block
+```
+andriod {
+    defaultConfig.ndkBuild {
+        // all of the ndk-build command line parameters are configurable from arguments
+        // the parameter names are the same as command line too.
+        arguments 'APP_STL=c++_static'
+    }
+}
+
+```
+Refer to [DSL page](Refer to DSL page for configurable devices 
+) for configurable devices 
 # Usage
 
 # ndk-build parameters
