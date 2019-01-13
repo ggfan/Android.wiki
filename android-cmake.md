@@ -1,6 +1,12 @@
 # CMake Readings
 - [Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
 
+# Top level hooks inside Gradle
+- [android.ndkDirectory](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.BaseExtension.html#com.android.build.gradle.BaseExtension:ndkDirectory)
+- [android.defaultConfig.ndk](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.DefaultConfig.html#com.android.build.gradle.internal.dsl.DefaultConfig:ndk)
+- android.defaultConfig.externalNativeBuild
+- android.externalNativeBuild
+
 # Gradle externalNativeBuild
 - [Android Plugin DSL](https://google.github.io/android-gradle-dsl/current/index.html)
 - [CMakeOptions inside defaultConfig block](https://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.ExternalNativeCmakeOptions.html)
