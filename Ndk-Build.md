@@ -1,5 +1,5 @@
 # From Gradle Script
-## inside defaultConfig block
+- Inside defaultConfig block
 ```
 andriod {
     defaultConfig.ndkBuild {
@@ -10,7 +10,21 @@ andriod {
 }
 
 ```
-Refer to [DSL page](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.NdkBuildOptions.html) for configurable devices 
+Refer to [DSL page](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.NdkBuildOptions.html) for list of configurable options
+
+- externalNativeBuild Block
+1. path
+1. buildStagingDirectory
+```
+android {
+    externalNativeBuild.ndkBuild {
+        path 'relateive-to-app-build.gradle + filename'
+        buildStagingDiretory 'relative-to-app's-build.gradle'
+    }
+}
+```
+Refer to [DSL page](http://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.NdkBuildOptions.html) for list of configurable options
+
 # Usage
 
 # ndk-build parameters
